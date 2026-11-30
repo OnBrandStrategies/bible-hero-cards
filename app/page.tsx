@@ -11,78 +11,86 @@ export default function HomePage() {
   const demo = paymentMode() !== "stripe";
   return (
     <main>
-      <section className="spread">
-        <div>
-          <p className="kicker">For a baptism, a birthday, a quiet Sunday</p>
-          <h1>Their name, on a hero’s card.</h1>
-          <p className="lede">
-            A trading card for a child you love. You choose the hero. We set a verse from
-            the King James Version beside a short blessing written for them. {price}, once.
+      <section className="hero-joy">
+        <p className="pill">A gift for a child you love</p>
+        <h1>
+          Their name
+          <em>on a Bible hero card</em>
+        </h1>
+        <p className="lede">
+          Pick a story they already love. We put their name on a card, with a King James
+          verse and a short blessing written for them. A grandparent gift that fits in a pocket.
+        </p>
+        <Link className="btn" href="/quiz">Make their card</Link>
+        <p className="fineprint">Free to look at first. {price} when you want to keep it.</p>
+        {demo && (
+          <p className="banner">
+            You are seeing a sample. No card is charged until payments are turned on.
           </p>
-          <Link className="btn" href="/quiz">Make their card</Link>
-          <p className="fineprint">No subscription. A photo is optional, and it stays private. You choose the day the gift goes out.</p>
-          {demo && (
-            <p className="banner">
-              This press is running a sample. Nothing is charged until a Stripe test key is set.
-            </p>
-          )}
-        </div>
+        )}
         <SampleCard />
       </section>
 
       <section className="section">
-        <h2>How a card is made</h2>
-        <ol className="making">
+        <p className="pill">How a card is made</p>
+        <h2>Three small steps</h2>
+        <ol className="steps">
           <li>
-            <span className="num">01</span>
+            <span>1</span>
             <div>
-              <strong>Their name, and a hero</strong>
-              <span className="muted">Age, a favorite story, and up to three virtues. A picture if you want one.</span>
+              <strong>Tell us about them</strong>
+              <p>A first name, an age, and a hero. A photo if you would like one on the card.</p>
             </div>
           </li>
           <li>
-            <span className="num">02</span>
+            <span>2</span>
             <div>
-              <strong>A proof, before you pay</strong>
-              <span className="muted">The stamp is part of the picture. It comes off only after the card is paid for.</span>
+              <strong>See it before you pay</strong>
+              <p>The proof has a stamp on it. The stamp comes off when the card is paid for.</p>
             </div>
           </li>
           <li>
-            <span className="num">03</span>
+            <span>3</span>
             <div>
-              <strong>Give it, or keep the date</strong>
-              <span className="muted">Send the page now, or on a morning you choose. Print the card at the kitchen table.</span>
+              <strong>Give it to them</strong>
+              <p>Send the page today, or save it for a morning you choose. Print it at home.</p>
             </div>
           </li>
         </ol>
       </section>
 
       <section className="section">
-        <h2>The eight</h2>
-        <p className="muted">Each card carries that hero’s story, in the King James words.</p>
-        <ol className="toc">
-          {listHeroes().map((hero, index) => (
+        <p className="pill">The stories</p>
+        <h2>Eight heroes they can know</h2>
+        <ul className="hero-pills">
+          {listHeroes().map((hero) => (
             <li key={hero.id}>
-              <b>{String(index + 1).padStart(2, "0")} {hero.name}</b>
+              <b>{hero.name}</b>
               <span>{hero.epithet}</span>
             </li>
           ))}
-        </ol>
+        </ul>
       </section>
 
       <section className="section">
-        <div className="sheet">
-          <h2>In the envelope</h2>
-          <dl>
-            <dt>The card</dt>
-            <dd>Front with their name and the hero. Back with one verse and a blessing.</dd>
-            <dt>Eight readings</dt>
-            <dd>A checked verse for each. The blessing is our own sentence. It is not scripture.</dd>
-            <dt>A page to open</dt>
-            <dd>The card turns over. A code opens free audio of the chapter. Print the sheet when you like.</dd>
-            <dt>More to print, if you want it</dt>
-            <dd>After the card, a comic, a coloring sheet, and a poster are {upsell}.</dd>
-          </dl>
+        <div className="soft-panel">
+          <p className="pill">What you receive</p>
+          <h2>A card, and a little more</h2>
+          <ul className="receive">
+            <li>
+              <strong>The card</strong>
+              Their name on the front. One verse and a blessing on the back.
+            </li>
+            <li>
+              <strong>Eight readings</strong>
+              Each verse is from the King James Version. The blessing beside it is ours, not scripture.
+            </li>
+            <li>
+              <strong>A page to open together</strong>
+              The card turns over. A code plays the chapter out loud. You can print the sheet.
+            </li>
+          </ul>
+          <p className="fineprint">If you want more paper later: a comic, a coloring page, and a poster for {upsell}.</p>
         </div>
       </section>
     </main>

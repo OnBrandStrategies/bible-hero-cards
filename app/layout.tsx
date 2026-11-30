@@ -8,8 +8,9 @@ import "./globals.css";
 
 const sans = localFont({
   src: [
-    { path: "../assets/fonts/SourceSans3-Regular.ttf", weight: "400", style: "normal" },
-    { path: "../assets/fonts/SourceSans3-Semibold.ttf", weight: "600", style: "normal" },
+    { path: "../assets/fonts/Nunito-Regular.ttf", weight: "400", style: "normal" },
+    { path: "../assets/fonts/Nunito-Bold.ttf", weight: "700", style: "normal" },
+    { path: "../assets/fonts/Nunito-ExtraBold.ttf", weight: "800", style: "normal" },
   ],
   variable: "--font-sans",
   display: "swap",
@@ -43,6 +44,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body className={`${sans.variable} ${display.variable} ${serif.variable}`}>
         <MetaPixel pixelId={pixelId()} />
         <div className="shell">
+          <p className="ribbon">King James verses, printed on a card they can keep.</p>
           <header className="masthead">
             <Link className="brand" href="/">
               <span className="brand-mark" aria-hidden="true" />
