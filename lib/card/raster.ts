@@ -10,10 +10,11 @@ let fontFiles: string[] | null = null;
 async function fonts(): Promise<string[]> {
   if (fontFiles) return fontFiles;
   fontFiles = [
-    "DejaVuSans.ttf",
-    "DejaVuSans-Bold.ttf",
-    "DejaVuSerif.ttf",
-    "DejaVuSerif-Bold.ttf",
+    "FrauncesDisplay-Bold.ttf",
+    "FrauncesText-Regular.ttf",
+    "FrauncesText-Italic.ttf",
+    "SourceSans3-Regular.ttf",
+    "SourceSans3-Semibold.ttf",
   ].map((file) => path.join(fontDir, file));
   await Promise.all(fontFiles.map((file) => readFile(file)));
   return fontFiles;
@@ -25,9 +26,9 @@ export async function rasterize(svg: string, width: number): Promise<Buffer> {
     font: {
       fontFiles: await fonts(),
       loadSystemFonts: false,
-      defaultFontFamily: "DejaVu Sans",
-      sansSerifFamily: "DejaVu Sans",
-      serifFamily: "DejaVu Serif",
+      defaultFontFamily: "Source Sans 3",
+      sansSerifFamily: "Source Sans 3",
+      serifFamily: "Fraunces",
     },
     textRendering: 1,
   });

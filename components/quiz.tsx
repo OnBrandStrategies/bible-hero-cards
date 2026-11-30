@@ -90,7 +90,7 @@ export function Quiz({ heroes }: { heroes: HeroChoice[] }) {
           <span key={index} className={index <= step ? "on" : ""} />
         ))}
       </div>
-      <p className="eyebrow">Step {step + 1} of {STEPS}</p>
+      <p className="kicker">{step + 1} / {STEPS}</p>
 
       {step === 0 && (
         <>

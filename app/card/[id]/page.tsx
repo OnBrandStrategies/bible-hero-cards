@@ -39,7 +39,7 @@ export default async function CardPage({
   return (
     <main className="narrow">
       <ConfirmSession sessionId={query.session_id} />
-      <p className="eyebrow">{card.paid ? "Ready to share" : "Preview"}</p>
+      <p className="kicker">{card.paid ? "Their card" : "A proof"}</p>
       <h1 className="question">{card.childName}</h1>
       <p className="muted">{hero.name} · {hero.title}</p>
       {!card.paid && <p className="banner">This link is still the watermarked preview.</p>}

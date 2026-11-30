@@ -11,19 +11,19 @@ export default function HomePage() {
   const demo = paymentMode() !== "stripe";
   return (
     <main>
-      <section className="layout hero">
+      <section className="spread">
         <div>
-          <p className="eyebrow">A keepsake gift</p>
-          <h1>A Bible hero card with their name on it.</h1>
+          <p className="kicker">For a baptism, a birthday, a quiet Sunday</p>
+          <h1>Their name, on a hero’s card.</h1>
           <p className="lede">
-            For a child you love. A few taps, a free preview, then a trading card, eight
-            King James verses, and a blessing written for them. {price}, once.
+            A trading card for a child you love. You choose the hero. We set a verse from
+            the King James Version beside a short blessing written for them. {price}, once.
           </p>
           <Link className="btn" href="/quiz">Make their card</Link>
-          <p className="fineprint">No subscription. Photos stay private. You choose when the gift email goes out.</p>
+          <p className="fineprint">No subscription. A photo is optional, and it stays private. You choose the day the gift goes out.</p>
           {demo && (
             <p className="banner">
-              This copy is in demo mode. Checkout will not charge a card until a Stripe test key is set.
+              This press is running a sample. Nothing is charged until a Stripe test key is set.
             </p>
           )}
         </div>
@@ -31,53 +31,59 @@ export default function HomePage() {
       </section>
 
       <section className="section">
-        <h2>How it works</h2>
-        <div className="steps">
-          <article className="step">
-            <strong>1. A short quiz</strong>
-            <span className="muted">Name, age, a hero they love, and a card style. A photo is optional.</span>
-          </article>
-          <article className="step">
-            <strong>2. A free preview</strong>
-            <span className="muted">See the card with a watermark baked into the image, before you pay.</span>
-          </article>
-          <article className="step">
-            <strong>3. Give it</strong>
-            <span className="muted">Send the reveal page now or on a day you choose. Print the card at home.</span>
-          </article>
-        </div>
-      </section>
-
-      <section className="section">
-        <h2>Eight heroes</h2>
-        <p className="muted">Each card quotes that hero&apos;s story from the King James Version.</p>
-        <div className="hero-grid">
-          {listHeroes().map((hero) => (
-            <div className="hero-chip" key={hero.id}>
-              <b>{hero.name}</b>
-              <span className="small muted">{hero.epithet}</span>
+        <h2>How a card is made</h2>
+        <ol className="making">
+          <li>
+            <span className="num">01</span>
+            <div>
+              <strong>Their name, and a hero</strong>
+              <span className="muted">Age, a favorite story, and up to three virtues. A picture if you want one.</span>
             </div>
-          ))}
-        </div>
+          </li>
+          <li>
+            <span className="num">02</span>
+            <div>
+              <strong>A proof, before you pay</strong>
+              <span className="muted">The stamp is part of the picture. It comes off only after the card is paid for.</span>
+            </div>
+          </li>
+          <li>
+            <span className="num">03</span>
+            <div>
+              <strong>Give it, or keep the date</strong>
+              <span className="muted">Send the page now, or on a morning you choose. Print the card at the kitchen table.</span>
+            </div>
+          </li>
+        </ol>
       </section>
 
       <section className="section">
-        <h2>What you receive</h2>
-        <div className="include">
-          <article>
-            <h3>The card</h3>
-            <p className="muted">Front with their name, hero, and story strengths. Back with a verse and a short blessing.</p>
-          </article>
-          <article>
-            <h3>Eight blessings</h3>
-            <p className="muted">A checked verse for each one. The blessing is original. It is not scripture, and it never replaces the verse.</p>
-          </article>
-          <article>
-            <h3>A page to share</h3>
-            <p className="muted">An animated reveal, a printable PDF, and a code that opens free audio of the hero&apos;s chapter.</p>
-          </article>
+        <h2>The eight</h2>
+        <p className="muted">Each card carries that hero’s story, in the King James words.</p>
+        <ol className="toc">
+          {listHeroes().map((hero, index) => (
+            <li key={hero.id}>
+              <b>{String(index + 1).padStart(2, "0")} {hero.name}</b>
+              <span>{hero.epithet}</span>
+            </li>
+          ))}
+        </ol>
+      </section>
+
+      <section className="section">
+        <div className="sheet">
+          <h2>In the envelope</h2>
+          <dl>
+            <dt>The card</dt>
+            <dd>Front with their name and the hero. Back with one verse and a blessing.</dd>
+            <dt>Eight readings</dt>
+            <dd>A checked verse for each. The blessing is our own sentence. It is not scripture.</dd>
+            <dt>A page to open</dt>
+            <dd>The card turns over. A code opens free audio of the chapter. Print the sheet when you like.</dd>
+            <dt>More to print, if you want it</dt>
+            <dd>After the card, a comic, a coloring sheet, and a poster are {upsell}.</dd>
+          </dl>
         </div>
-        <p className="fineprint">After checkout you can add a comic, a coloring sheet, and a poster for {upsell}.</p>
       </section>
     </main>
   );

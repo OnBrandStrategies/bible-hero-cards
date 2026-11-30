@@ -86,10 +86,11 @@ describe("watermark", () => {
   it("burns the preview mark into the svg and leaves the paid card clean", () => {
     const preview = buildCardSvg("front", { ...input, watermark: true });
     const finalCard = buildCardSvg("front", { ...input, watermark: false });
-    assert.match(preview, /PREVIEW/);
-    assert.doesNotMatch(finalCard, /PREVIEW/);
-    assert.match(finalCard, /Esther 8:16|Anna/);
+    assert.match(preview, /PROOF/);
+    assert.match(preview, /NO\. 02/);
+    assert.doesNotMatch(finalCard, /PROOF/);
+    assert.match(finalCard, /Anna/);
     assert.match(buildCardSvg("back", { ...input, watermark: false }), /Esther 8:16/);
-    assert.doesNotMatch(buildCardSvg("back", { ...input, watermark: false }), /PREVIEW/);
+    assert.doesNotMatch(buildCardSvg("back", { ...input, watermark: false }), /PROOF/);
   });
 });

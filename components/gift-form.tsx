@@ -101,14 +101,14 @@ export function GiftForm({
         </label>
       )}
       {payments === "demo" && (
-        <p className="banner">Demo checkout is on, so this sample order is marked paid without a charge. Add a Stripe test key before any real sale.</p>
+        <p className="banner">Sample checkout. This order is marked paid and nothing is charged. A Stripe test key is required before a real sale.</p>
       )}
       {payments === "unconfigured" && <p className="error">Payments are not configured on this server yet.</p>}
       {error && <p className="error">{error}</p>}
       <button className="btn full" type="submit" disabled={busy || payments === "unconfigured"}>
-        {busy ? "Starting checkout…" : payments === "demo" ? `Continue in demo · ${priceLabel}` : `Checkout · ${priceLabel}`}
+        {busy ? "Starting checkout…" : payments === "demo" ? `Sample order · ${priceLabel}` : `Pay ${priceLabel}`}
       </button>
-      <p className="small muted">One payment. The card pack includes eight verse blessings and a printable PDF. Stripe test mode does not create a live charge.</p>
+      <p className="small muted">One payment. The pack is the card, eight verse blessings, and a sheet to print. Stripe test mode does not charge a real card.</p>
     </form>
   );
 }

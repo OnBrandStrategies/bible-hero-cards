@@ -72,14 +72,14 @@ export function UpsellActions({
 
   return (
     <div className="stack">
-      {demo && <p className="banner">Demo mode marked the card paid without a Stripe charge.</p>}
+      {demo && <p className="banner">Sample order. No charge was made.</p>}
       {!upsellPaid && (
         <>
           <button className="btn full" type="button" disabled={busy} onClick={() => void buy()}>
-            {busy ? "Starting checkout…" : `Add the bundle · ${priceLabel}`}
+            {busy ? "Starting checkout…" : `Add these pages · ${priceLabel}`}
           </button>
           <a className="btn secondary full" href={`/card/${cardId}`}>
-            No thanks — open the card
+            No, just the card
           </a>
         </>
       )}

@@ -1,38 +1,42 @@
 export function SampleCard() {
   return (
-    <figure className="sample" aria-label="Example card for a child named Anna">
+    <figure className="spread-card" aria-label="Example card for a child named Anna">
       <svg viewBox="0 0 340 476" role="img">
-        <title>Example card. Anna, Queen of Courage, like Esther.</title>
-        <rect width="340" height="476" rx="22" fill="#fffaf3" />
-        <rect x="10" y="10" width="320" height="456" rx="18" fill="none" stroke="#a68445" strokeWidth="2" />
-        <clipPath id="sampleArt">
-          <rect x="22" y="22" width="296" height="250" rx="14" />
-        </clipPath>
-        <g clipPath="url(#sampleArt)">
-          <rect x="22" y="22" width="296" height="250" fill="#6d3a55" />
-          <rect x="48" y="48" width="244" height="190" fill="#f3e6d0" />
-          <path d="M70 90h200" stroke="#c4a15a" strokeWidth="4" />
-          <path d="M110 90v120M230 90v120" stroke="#d7b56a" strokeWidth="5" />
-          <path d="M145 150l25-36 25 36" fill="none" stroke="#c8962e" strokeWidth="5" />
-        </g>
-        <text x="170" y="312" textAnchor="middle" fontFamily="Georgia, serif" fontSize="32" fill="#3a271c">
+        <title>Example card. Anna, like Esther. Not a real child.</title>
+        <rect width="340" height="476" fill="#fbf7f0" />
+        <rect x="8" y="8" width="324" height="460" fill="none" stroke="#8d6a32" strokeWidth="1.4" />
+        <rect x="14" y="14" width="312" height="448" fill="none" stroke="#8d6a32" strokeWidth="0.6" />
+        <text x="26" y="36" fill="#8c2f2a" fontSize="11" fontFamily="var(--font-sans), sans-serif" letterSpacing="1.5">
+          NO. 02 / 08
+        </text>
+        <text x="314" y="36" textAnchor="end" fill="#3e4856" fontSize="11" fontFamily="var(--font-sans), sans-serif">
+          HEIRLOOM
+        </text>
+        <rect x="26" y="48" width="288" height="230" fill="#6e2430" />
+        <rect x="40" y="62" width="260" height="202" fill="#f3e6d0" />
+        <path d="M58 96h224" stroke="#b0893e" strokeWidth="3" />
+        <path d="M96 96v130M244 96v130" stroke="#c4a36a" strokeWidth="4" />
+        <path d="M118 96c18-28 36-28 54 0M186 96c18-28 36-28 54 0" fill="none" stroke="#8d6a32" strokeWidth="3" />
+        <path d="M132 168l18-22 16 14 16-26 16 18 18-16 12 32H132z" fill="#e6c36a" stroke="#8d6a32" strokeWidth="1.2" />
+        <ellipse cx="78" cy="236" rx="16" ry="6" fill="#6e8f62" />
+        <ellipse cx="262" cy="236" rx="16" ry="6" fill="#6e8f62" />
+        <text x="170" y="322" textAnchor="middle" fill="#1b2430" fontSize="40" fontFamily="var(--font-display), serif">
           Anna
         </text>
-        <text x="170" y="340" textAnchor="middle" fontFamily="Georgia, sans-serif" fontSize="13" fill="#8d3b3b">
+        <text x="170" y="346" textAnchor="middle" fill="#8c2f2a" fontSize="13" fontFamily="var(--font-sans), sans-serif">
           Esther · Queen of Courage
         </text>
-        <text x="170" y="372" textAnchor="middle" fontSize="10" letterSpacing="2" fill="#6f5848">
-          STORY STRENGTHS
-        </text>
-        <text x="78" y="400" textAnchor="middle" fontSize="12" fill="#3a271c">Faith</text>
-        <text x="170" y="400" textAnchor="middle" fontSize="12" fill="#3a271c">Courage</text>
-        <text x="262" y="400" textAnchor="middle" fontSize="12" fill="#3a271c">Kindness</text>
-        <g fill="#8d3b3b">
-          <circle cx="58" cy="418" r="4" /><circle cx="72" cy="418" r="4" /><circle cx="86" cy="418" r="4" /><circle cx="100" cy="418" r="4" />
-          <circle cx="150" cy="418" r="4" /><circle cx="164" cy="418" r="4" /><circle cx="178" cy="418" r="4" /><circle cx="192" cy="418" r="4" /><circle cx="206" cy="418" r="4" />
-          <circle cx="242" cy="418" r="4" /><circle cx="256" cy="418" r="4" /><circle cx="270" cy="418" r="4" />
+        <text x="78" y="390" textAnchor="middle" fill="#1b2430" fontSize="11" fontFamily="var(--font-sans), sans-serif">Faith</text>
+        <text x="170" y="390" textAnchor="middle" fill="#1b2430" fontSize="11" fontFamily="var(--font-sans), sans-serif">Courage</text>
+        <text x="262" y="390" textAnchor="middle" fill="#1b2430" fontSize="11" fontFamily="var(--font-sans), sans-serif">Kindness</text>
+        <g fill="#8c2f2a">
+          <circle cx="58" cy="408" r="3.2" /><circle cx="70" cy="408" r="3.2" /><circle cx="82" cy="408" r="3.2" /><circle cx="94" cy="408" r="3.2" />
+          <circle cx="146" cy="408" r="3.2" /><circle cx="158" cy="408" r="3.2" /><circle cx="170" cy="408" r="3.2" /><circle cx="182" cy="408" r="3.2" /><circle cx="194" cy="408" r="3.2" />
+          <circle cx="242" cy="408" r="3.2" /><circle cx="254" cy="408" r="3.2" /><circle cx="266" cy="408" r="3.2" />
         </g>
-        <text x="170" y="452" textAnchor="middle" fontSize="11" fill="#6f5848">Example · not a real child</text>
+        <text x="170" y="448" textAnchor="middle" fill="#3e4856" fontSize="10" fontFamily="var(--font-sans), sans-serif">
+          Example · not a real child
+        </text>
       </svg>
     </figure>
   );

@@ -1,7 +1,12 @@
-DejaVu fonts (DejaVuSans and DejaVuSerif) are redistributed with this
-project so card images can be rendered without a network fetch.
+Fraunces
+Copyright 2018 The Fraunces Project Authors (https://github.com/undercasetype/Fraunces)
+Licensed under the SIL Open Font License, Version 1.1.
+https://openfontlicense.org
 
-Copyright: Bitstream, Inc. (Vera), Tavmjong Bah (Arev), and the DejaVu
-contributors. The fonts are licensed under the Bitstream Vera license,
-the Arev Fonts license, and public-domain changes. See
-https://dejavu-fonts.github.io/License.html
+Source Sans 3
+Copyright 2010–2023 Adobe (http://www.adobe.com/), with Reserved Font Name "Source".
+Licensed under the SIL Open Font License, Version 1.1.
+https://openfontlicense.org
+
+These files are static instances used to set the site and the cards.
+They are redistributed so the press can render without a network fetch.

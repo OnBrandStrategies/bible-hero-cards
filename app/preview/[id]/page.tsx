@@ -23,9 +23,9 @@ export default async function PreviewPage({ params }: { params: Promise<{ id: st
   return (
     <main className="narrow">
       <TrackOnView event="ViewContent" onceKey={`preview-${id}`} />
-      <p className="eyebrow">Free preview</p>
+      <p className="kicker">A proof</p>
       <h1 className="question">{card.childName} and {hero.name}</h1>
-      <p className="muted">The watermark is part of the image. Paying removes it and unlocks the print file.</p>
+      <p className="muted">The stamp is printed into the picture. It lifts after the card is paid for.</p>
       <Reveal name={card.childName} paid={false} frontSrc={front} backSrc={back} />
       <div className="panel stack" style={{ marginTop: 18 }}>
         <h2>Send it as a gift</h2>
