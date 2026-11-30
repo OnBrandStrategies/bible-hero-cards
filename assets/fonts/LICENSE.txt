@@ -1,0 +1,7 @@
+DejaVu fonts (DejaVuSans and DejaVuSerif) are redistributed with this
+project so card images can be rendered without a network fetch.
+
+Copyright: Bitstream, Inc. (Vera), Tavmjong Bah (Arev), and the DejaVu
+contributors. The fonts are licensed under the Bitstream Vera license,
+the Arev Fonts license, and public-domain changes. See
+https://dejavu-fonts.github.io/License.html
