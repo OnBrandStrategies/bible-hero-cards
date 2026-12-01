@@ -1,9 +1,18 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { HeroMark } from "@/components/hero-mark";
 import { SampleCard } from "@/components/sample-card";
 import { paymentMode, publicConfig } from "@/lib/config";
 import { listHeroes } from "@/lib/heroes";
 import { formatMoney } from "@/lib/pricing";
+
+const headline = "Inspire your kids and grandkids with heroes of the Bible";
+const description = `${headline}. A personalized card with their name, a verse, and a blessing.`;
+
+export const metadata: Metadata = {
+  title: { absolute: headline },
+  description,
+};
 
 export default function HomePage() {
   const config = publicConfig();
@@ -14,10 +23,7 @@ export default function HomePage() {
     <main>
       <section className="hero-joy">
         <p className="pill">A gift for a child you love</p>
-        <h1>
-          Their name
-          <em>on a Bible hero card</em>
-        </h1>
+        <h1>{headline}</h1>
         <p className="lede">
           Pick a story they already love. We put their name on a card, with a King James
           verse and a short blessing written for them. A grandparent gift that fits in a pocket.
