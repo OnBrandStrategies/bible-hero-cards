@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
+import { HeroMark } from "@/components/hero-mark";
 import { track } from "@/components/pixel";
 import {
   AGE_LABELS,
@@ -166,14 +167,17 @@ export function Quiz({ heroes }: { heroes: HeroChoice[] }) {
               <button
                 key={item.id}
                 type="button"
-                className="choice"
+                className="choice hero-choice"
                 onClick={() => {
                   setHero(item.id);
                   setStep(4);
                 }}
               >
-                {item.name}
-                <small>{item.epithet}</small>
+                <HeroMark id={item.id} />
+                <span>
+                  {item.name}
+                  <small>{item.epithet}</small>
+                </span>
               </button>
             ))}
           </div>

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { HeroMark } from "@/components/hero-mark";
 import { SampleCard } from "@/components/sample-card";
 import { paymentMode, publicConfig } from "@/lib/config";
 import { listHeroes } from "@/lib/heroes";
@@ -65,8 +66,11 @@ export default function HomePage() {
         <ul className="hero-pills">
           {listHeroes().map((hero) => (
             <li key={hero.id}>
-              <b>{hero.name}</b>
-              <span>{hero.epithet}</span>
+              <HeroMark id={hero.id} />
+              <span>
+                <b>{hero.name}</b>
+                <span>{hero.epithet}</span>
+              </span>
             </li>
           ))}
         </ul>
