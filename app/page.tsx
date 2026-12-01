@@ -23,12 +23,12 @@ export default function HomePage() {
         </p>
         <Link className="btn" href="/quiz">Make their card</Link>
         <p className="fineprint">Free to look at first. {price} when you want to keep it.</p>
+        <SampleCard />
         {demo && (
           <p className="banner">
             You are seeing a sample. Nothing is charged until payments are turned on.
           </p>
         )}
-        <SampleCard />
       </section>
 
       <section className="section">
