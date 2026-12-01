@@ -25,7 +25,7 @@ export default function HomePage() {
         <p className="fineprint">Free to look at first. {price} when you want to keep it.</p>
         {demo && (
           <p className="banner">
-            You are seeing a sample. No card is charged until payments are turned on.
+            You are seeing a sample. Nothing is charged until payments are turned on.
           </p>
         )}
         <SampleCard />
@@ -82,12 +82,12 @@ export default function HomePage() {
               Their name on the front. One verse and a blessing on the back.
             </li>
             <li>
-              <strong>Eight readings</strong>
+              <strong>Eight verses</strong>
               Each verse is from the King James Version. The blessing beside it is ours, not scripture.
             </li>
             <li>
               <strong>A page to open together</strong>
-              The card turns over. A code plays the chapter out loud. You can print the sheet.
+              The card turns over. A QR code opens the chapter so you can hear it. You can print the sheet.
             </li>
           </ul>
           <p className="fineprint">If you want more paper later: a comic, a coloring page, and a poster for {upsell}.</p>

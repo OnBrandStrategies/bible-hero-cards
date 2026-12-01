@@ -17,7 +17,10 @@ export function SampleCard() {
         <path d="M58 96h224" stroke="#b0893e" strokeWidth="3" />
         <path d="M96 96v130M244 96v130" stroke="#c4a36a" strokeWidth="4" />
         <path d="M118 96c18-28 36-28 54 0M186 96c18-28 36-28 54 0" fill="none" stroke="#8d6a32" strokeWidth="3" />
-        <path d="M132 168l18-22 16 14 16-26 16 18 18-16 12 32H132z" fill="#e6c36a" stroke="#8d6a32" strokeWidth="1.2" />
+        <path d="M138 208l10-22 12 14 10-28 10 28 12-14 10 22h-64z" fill="#e6c36a" stroke="#8d6a32" strokeWidth="1.4" strokeLinejoin="round" />
+        <circle cx="148" cy="188" r="2.6" fill="#8c2f2a" />
+        <circle cx="170" cy="174" r="2.8" fill="#8c2f2a" />
+        <circle cx="192" cy="188" r="2.6" fill="#8c2f2a" />
         <ellipse cx="78" cy="236" rx="16" ry="6" fill="#6e8f62" />
         <ellipse cx="262" cy="236" rx="16" ry="6" fill="#6e8f62" />
         <text x="170" y="322" textAnchor="middle" fill="#1b2430" fontSize="40" fontFamily="var(--font-display), serif">

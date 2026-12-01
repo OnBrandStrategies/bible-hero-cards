@@ -43,8 +43,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en">
       <body className={`${sans.variable} ${display.variable} ${serif.variable}`}>
         <MetaPixel pixelId={pixelId()} />
+        <p className="ribbon">King James verses, printed on a card they can keep.</p>
         <div className="shell">
-          <p className="ribbon">King James verses, printed on a card they can keep.</p>
           <header className="masthead">
             <Link className="brand" href="/">
               <span className="brand-mark" aria-hidden="true" />

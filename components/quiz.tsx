@@ -108,7 +108,7 @@ export function Quiz({ heroes }: { heroes: HeroChoice[] }) {
             }}
           />
           <div className="row">
-            <button className="btn" type="button" disabled={!name.trim()} onClick={() => setStep(1)}>
+            <button className="btn full" type="button" disabled={!name.trim()} onClick={() => setStep(1)}>
               Continue
             </button>
           </div>
@@ -198,7 +198,7 @@ export function Quiz({ heroes }: { heroes: HeroChoice[] }) {
             ))}
           </div>
           <div className="row">
-            <button className="btn" type="button" disabled={virtues.length === 0} onClick={() => setStep(5)}>
+            <button className="btn full" type="button" disabled={virtues.length === 0} onClick={() => setStep(5)}>
               Continue
             </button>
           </div>
@@ -222,11 +222,11 @@ export function Quiz({ heroes }: { heroes: HeroChoice[] }) {
 
       {error && <p className="error">{error}</p>}
       {step > 0 && !busy && (
-        <div className="row">
-          <button className="btn secondary" type="button" onClick={() => setStep((value) => value - 1)}>
+        <p className="back-row">
+          <button className="linkish" type="button" onClick={() => setStep((value) => value - 1)}>
             Back
           </button>
-        </div>
+        </p>
       )}
     </div>
   );

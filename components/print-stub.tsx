@@ -6,7 +6,7 @@ export function PrintStub({ cardId, priceLabel }: { cardId: string; priceLabel: 
   const [message, setMessage] = useState<string | null>(null);
   return (
     <div className="panel stack">
-      <h2 className="serif">A printed card</h2>
+      <h2 className="quiet-title">A printed card</h2>
       <p className="muted">A physical card would be {priceLabel}. Ordering is not live, and this button does not charge anyone.</p>
       <button
         className="btn secondary"
